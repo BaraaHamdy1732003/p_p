@@ -1,0 +1,38 @@
+[
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/main.c.o' -MF 'crt@exe/main.c.o.d' -o 'crt@exe/main.c.o' -c ../main.c",
+    "file": "../main.c",
+    "output": "crt@exe/main.c.o"
+  },
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/renderer.c.o' -MF 'crt@exe/renderer.c.o.d' -o 'crt@exe/renderer.c.o' -c ../renderer.c",
+    "file": "../renderer.c",
+    "output": "crt@exe/renderer.c.o"
+  },
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/jpeg.c.o' -MF 'crt@exe/jpeg.c.o.d' -o 'crt@exe/jpeg.c.o' -c ../jpeg.c",
+    "file": "../jpeg.c",
+    "output": "crt@exe/jpeg.c.o"
+  },
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/util.c.o' -MF 'crt@exe/util.c.o.d' -o 'crt@exe/util.c.o' -c ../util.c",
+    "file": "../util.c",
+    "output": "crt@exe/util.c.o"
+  },
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/sphere.c.o' -MF 'crt@exe/sphere.c.o.d' -o 'crt@exe/sphere.c.o' -c ../sphere.c",
+    "file": "../sphere.c",
+    "output": "crt@exe/sphere.c.o"
+  },
+  {
+    "directory": "/home/baraa/Documents/pp/crt/buildDir",
+    "command": "cc -Icrt@exe -I. -I.. -fdiagnostics-color=always -pipe -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -Wextra -Wpedantic -g -std=c23 -O2 -g -MD -MQ 'crt@exe/vec.c.o' -MF 'crt@exe/vec.c.o.d' -o 'crt@exe/vec.c.o' -c ../vec.c",
+    "file": "../vec.c",
+    "output": "crt@exe/vec.c.o"
+  }
+]

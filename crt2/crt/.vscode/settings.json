@@ -1,0 +1,5 @@
+{
+    "cSpell.enabled": false,
+    "C_Cpp.default.compileCommands": "/home/roman/c-projects/crt/builddir/compile_commands.json",
+    "C_Cpp.default.configurationProvider": "mesonbuild.mesonbuild"
+}

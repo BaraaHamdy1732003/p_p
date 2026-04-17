@@ -1,0 +1,1 @@
+[{"name": "libjpeg", "version": "2.0.3", "compile_args": [], "link_args": ["/usr/lib/gcc/x86_64-linux-gnu/9/../../../x86_64-linux-gnu/libjpeg.so"]}]
